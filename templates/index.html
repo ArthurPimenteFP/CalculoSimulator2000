@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">CalculoSimulator2000 </h2>
+
+<form method="POST">
+
+    <div class="mb-3">
+        <label class="form-label">Digite a distância total em km:</label>
+        <input type="number" min="1.00" name="km" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Digite o consumo médio do veículo em km/l:</label>
+        <input type="number" min="1.00" name="kml" class="form-control" required>
+    </div>
+ 
+    <div class="mb-3">
+        <label class="form-label">Preço do litro do combustivel R$:</label>
+        <input type="number"   min="1.00" step="0.01" name="preco" class="form-control" required>
+    </div>
+
+   
+
+    <button type="submit" class="btn btn-primary">Calcular viagem </button>
+
+</form>
+
+{% endblock %}
